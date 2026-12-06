@@ -1,0 +1,3 @@
+# AlliedScore website
+Upload index.html, style.css and placeholder.svg to the root of your GitHub Pages repository. In Settings > Pages choose Deploy from a branch, main, / (root), Save.
+Replace team member names, roles, and placeholder.svg image references with actual uploaded photos. Confirm the listed services and platforms. Replace your-email@example.com and YOUR_FORM_ID with your business email and Formspree endpoint ID. Test form delivery before publishing. Stock photographs are illustrative and externally hosted; check availability and applicable terms. Do not upload confidential client information. The site describes business-to-business freelance support; review applicable credit repair, privacy, and advertising laws before launch.
